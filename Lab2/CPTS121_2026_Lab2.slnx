@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CPTS121_2026_Lab2/CPTS121_2026_Lab2.vcxproj" />
+</Solution>
